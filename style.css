@@ -51,7 +51,7 @@ nav a:hover{
 
 /* HERO */
 .hero{
-  margin-top:80px;
+  margin-top:120px;
   padding:100px 20px;
   text-align:center;
   background:linear-gradient(135deg,#eaf2ff,#ffffff);
@@ -223,4 +223,44 @@ nav a:hover{
 nav a.active-link {
   color: #ff8800;
   font-weight: 600;
+}
+/* DISCOUNT BANNER */
+.discount-banner{
+  width:100%;
+  background:linear-gradient(90deg,#0a258d,#127b07);
+  color:white;
+  text-align:center;
+  padding:10px 15px;
+  font-size:14px;
+  font-weight:600;
+  letter-spacing:0.5px;
+  position:fixed;
+  top:0;
+  z-index:1100;
+  animation: slideDown 0.6s ease;
+}
+
+/* Push navbar down */
+.navbar{
+  top:40px;
+}
+
+/* Slide Animation */
+@keyframes slideDown{
+  from{
+    transform:translateY(-100%);
+  }
+  to{
+    transform:translateY(0);
+  }
+}
+.banner-text{
+  white-space:nowrap;
+  display:inline-block;
+  animation: scrollText 18s linear infinite;
+}
+
+@keyframes scrollText{
+  from{ transform:translateX(100%); }
+  to{ transform:translateX(-100%); }
 }
